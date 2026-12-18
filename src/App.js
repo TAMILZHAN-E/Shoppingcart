@@ -359,7 +359,7 @@ function App() {
      <Routes>
       <Route path='/' element={<Ecommerce/>}/>
       <Route path='/products' element={<Productshow/>}/>
-      <Route path='/trackorder' element={<TrackOrder/>}/>
+      <Route path='/trackorder/:pid' element={<TrackOrder/>}/>
      </Routes>
   );
 }

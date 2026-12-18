@@ -90,9 +90,9 @@ const Productshow = () => {
                   <Button variant="outlined" color="error" size="small" onClick={() => handleDelete(item.pid)} sx={{ mr: 1 }}>
                     Delete
                   </Button>
-                  <Button component={Link} to={`/track/${item.pid}`} variant="contained" color="primary" size="small">
-                    Order
-                  </Button>
+                  <Button component={Link} to={`/trackorder/${item.pid}`} variant="contained" color="primary" size="small">
+                      Order
+                 </Button>
                 </TableCell>
               </TableRow>
             ))}
